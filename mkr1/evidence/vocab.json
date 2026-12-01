@@ -1,0 +1,1017 @@
+{
+  "vocabulary": {
+    "word": "vocabulary",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/vəʊˈkabjʊləɹɪ/",
+    "part_of_speech": "іменник",
+    "level": "B1",
+    "translation_uk": [
+      "словниковий запас",
+      "лексика",
+      "словник"
+    ],
+    "uk_candidates": [
+      "словниковий запас",
+      "лексика",
+      "словник"
+    ],
+    "definition_en": "A list of words, especially those related to a specific subject or used by a particular group of people.",
+    "simple_en": "A collection of words you know and use.",
+    "explanation_uk": "Набір слів, які ви знаєте та використовуєте.",
+    "examples": [
+      {
+        "en": "She is studying the vocabulary of medical terms.",
+        "uk": "Вивчає лексику медичних термінів."
+      },
+      {
+        "en": "Learning new vocabulary is important for improving your language skills.",
+        "uk": "Вивчення нової лексики є важливим для покращення ваших мовних навичок."
+      }
+    ],
+    "synonyms": [
+      "glossary",
+      "word-stock",
+      "lexicon",
+      "terminology"
+    ],
+    "added": "2026-11-30T22:02:57",
+    "stats": {
+      "correct": 0,
+      "wrong": 2,
+      "last_tested": "2026-12-01T17:18:59"
+    }
+  },
+  "world": {
+    "word": "world",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/wɝld/",
+    "part_of_speech": "іменник",
+    "level": "B1",
+    "translation_uk": [
+      "світ",
+      "період історії",
+      "всесвіт"
+    ],
+    "uk_candidates": [
+      "світ",
+      "період історії",
+      "всесвіт",
+      "земна куля",
+      "світовий",
+      "сфера",
+      "галузь",
+      "товариство",
+      "життя",
+      "земля"
+    ],
+    "definition_en": "The Earth and all the living things on it.",
+    "simple_en": "The whole Earth and the people and animals on it.",
+    "explanation_uk": "Вся Земля і люди і тварини на ній.",
+    "examples": [
+      {
+        "en": "The world is a big place with many different cultures.",
+        "uk": "Світ — це велике місце з багатьма різними культурами."
+      },
+      {
+        "en": "She has traveled to many parts of the world.",
+        "uk": "Вона об’їздила багато країн світу."
+      }
+    ],
+    "synonyms": [
+      "Earth",
+      "planet",
+      "globe",
+      "universe"
+    ],
+    "added": "2026-11-30T22:03:25",
+    "stats": {
+      "correct": 2,
+      "wrong": 0,
+      "last_tested": "2026-12-01T18:08:13"
+    }
+  },
+  "leakage": {
+    "word": "leakage",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ˈliː.kɪ.dʒə/",
+    "part_of_speech": "іменник",
+    "level": "B1",
+    "translation_uk": [
+      "витік",
+      "просочування"
+    ],
+    "uk_candidates": [
+      "витік",
+      "просочування",
+      "втрата"
+    ],
+    "definition_en": "A small amount of liquid or gas that escapes from a container or pipe.",
+    "simple_en": "Water or air that escapes from a place where it shouldn't.",
+    "explanation_uk": "Вода або повітря, які виходять з місця, звідки їм не слід.",
+    "examples": [
+      {
+        "en": "There was a leakage in the water pipe, causing the floor to get wet.",
+        "uk": "Стався витік у водопровідній трубі, внаслідок чого підлога промокла."
+      },
+      {
+        "en": "The oil leakage from the car engine was causing the smell in the garage.",
+        "uk": "Причиною запаху в гаражі був витік масла з двигуна автомобіля."
+      }
+    ],
+    "synonyms": [
+      "leak",
+      "spill",
+      "escape",
+      "drainage"
+    ],
+    "added": "2026-11-30T22:04:49",
+    "stats": {
+      "correct": 1,
+      "wrong": 0,
+      "last_tested": "2026-12-01T17:18:59"
+    }
+  },
+  "random": {
+    "word": "random",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ˈɹændəm/",
+    "part_of_speech": "прикметник",
+    "level": "B1",
+    "translation_uk": [
+      "випадковий",
+      "непродуманий"
+    ],
+    "uk_candidates": [
+      "випадковий",
+      "непродуманий",
+      "квапливість"
+    ],
+    "definition_en": "Happening without a pattern or plan; unpredictable.",
+    "simple_en": "Something random is not planned and can happen in any way.",
+    "explanation_uk": "Щось випадкове не планується і може статися як завгодно.",
+    "examples": [
+      {
+        "en": "The winner of the prize was chosen randomly.",
+        "uk": "Переможець призу був обраний випадковим чином."
+      },
+      {
+        "en": "The weather is so random; one day it's sunny, the next it's rainy.",
+        "uk": "Погода така випадкова; один день сонячно, наступний дощ."
+      }
+    ],
+    "synonyms": [
+      "arbitrary",
+      "unplanned",
+      "unpredictable",
+      "unexpected"
+    ],
+    "added": "2026-11-30T22:10:18",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "evidence": {
+    "word": "evidence",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "[ˈɛvəɾəns]",
+    "part_of_speech": "іменник",
+    "level": "B1",
+    "translation_uk": [
+      "докази",
+      "доказ",
+      "очевидність"
+    ],
+    "uk_candidates": [
+      "докази",
+      "доказ",
+      "очевидність",
+      "наочність",
+      "свідчення",
+      "довід",
+      "наявність",
+      "показання",
+      "свідок",
+      "доводити",
+      "свідчити"
+    ],
+    "definition_en": "Facts or observations that show something is true.",
+    "simple_en": "Things that prove something is real or true.",
+    "explanation_uk": "Речі, які доводять, що щось є реальним або правдивим.",
+    "examples": [
+      {
+        "en": "The fingerprints on the knife were evidence that the suspect had been there.",
+        "uk": "Відбитки пальців на ножі свідчать про те, що підозрюваний був там."
+      },
+      {
+        "en": "The witnesses' statements provided evidence that the accident was caused by the driver's negligence.",
+        "uk": "Зі слів свідків свідчать, що аварія сталася через недбалість водія."
+      }
+    ],
+    "synonyms": [
+      "proof",
+      "sign",
+      "clue",
+      "indication"
+    ],
+    "added": "2026-12-01T16:37:32",
+    "stats": {
+      "correct": 0,
+      "wrong": 1,
+      "last_tested": "2026-12-01T17:18:59"
+    }
+  },
+  "artificial": {
+    "word": "artificial",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ɑːtəˈfɪʃəl/",
+    "part_of_speech": "прикметник",
+    "level": "B1",
+    "translation_uk": [
+      "штучні",
+      "напускний",
+      "штучний"
+    ],
+    "uk_candidates": [
+      "штучні",
+      "напускний",
+      "штучний",
+      "неприродний",
+      "роблений",
+      "синтетичний",
+      "вдаваний",
+      "неправдивий",
+      "удаваний"
+    ],
+    "definition_en": "Made by people, not naturally occurring.",
+    "simple_en": "Something that is not natural, but made by humans.",
+    "explanation_uk": "Щось неприродне, а створене людьми.",
+    "examples": [
+      {
+        "en": "The flowers in the vase are artificial, not real.",
+        "uk": "Квіти у вазі штучні, не справжні."
+      },
+      {
+        "en": "The job is artificial; it doesn't exist in the real world.",
+        "uk": "Робота штучна; його не існує в реальному світі."
+      }
+    ],
+    "synonyms": [
+      "artificious",
+      "synthetic",
+      "manufactured",
+      "fake"
+    ],
+    "added": "2026-12-01T17:18:11",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "intelligent": {
+    "word": "intelligent",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ɪnˈtɛlɪd͡ʒənt/",
+    "part_of_speech": "прикметник",
+    "level": "B1",
+    "translation_uk": [
+      "розумний",
+      "інформаційний",
+      "кмітливий"
+    ],
+    "uk_candidates": [
+      "розумний",
+      "інформаційний",
+      "кмітливий",
+      "розвинений",
+      "знаючий"
+    ],
+    "definition_en": "Having a good ability to understand and learn things.",
+    "simple_en": "Smart and quick to understand.",
+    "explanation_uk": "Розумний і швидкий для розуміння.",
+    "examples": [
+      {
+        "en": "She is very intelligent and always comes up with good ideas.",
+        "uk": "Вона дуже розумна і завжди придумує гарні ідеї."
+      },
+      {
+        "en": "The intelligent design of the building makes it energy-efficient.",
+        "uk": "Продумана конструкція будівлі робить її енергоефективною."
+      }
+    ],
+    "synonyms": [
+      "smart",
+      "clever",
+      "bright",
+      "quick-witted"
+    ],
+    "added": "2026-12-01T17:45:22",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "sociable": {
+    "word": "sociable",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ˈsəʊʃəbl/",
+    "part_of_speech": "прикметник",
+    "level": "B1",
+    "translation_uk": [
+      "комунікабельний",
+      "товариський"
+    ],
+    "uk_candidates": [
+      "комунікабельний",
+      "товариський",
+      "дружелюбний"
+    ],
+    "definition_en": "Tending to socialize or be social.",
+    "simple_en": "Likes to make friends and talk to people.",
+    "explanation_uk": "Любить заводити друзів і спілкуватися з людьми.",
+    "examples": [
+      {
+        "en": "She is very sociable and always enjoys meeting new people.",
+        "uk": "Вона дуже комунікабельна і завжди із задоволенням знайомиться з новими людьми."
+      },
+      {
+        "en": "The party was sociable, with lots of people chatting and laughing.",
+        "uk": "Вечірка була товариською, багато людей спілкувалися та сміялися."
+      }
+    ],
+    "synonyms": [
+      "congenial",
+      "friendly",
+      "inviting"
+    ],
+    "added": "2026-12-01T17:50:19",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "suit": {
+    "word": "suit",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/s(j)uːt/",
+    "part_of_speech": "іменник, дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "костюм"
+    ],
+    "uk_candidates": [
+      "костюм",
+      "вбрання",
+      "згода",
+      "набір",
+      "порхання",
+      "сватання",
+      "жіночий костюм",
+      "чоловічий костюм",
+      "годитися",
+      "бути корисним",
+      "личити",
+      "надаватися",
+      "пристосовувати",
+      "доповнювати",
+      "пасувати",
+      "задовольняти"
+    ],
+    "definition_en": "A suit is a set of matching clothes, often used in formal or professional settings.",
+    "simple_en": "A suit is a set of clothes that go well together, like a jacket and trousers.",
+    "explanation_uk": "Костюм - це комплект одягу, який добре поєднується, наприклад піджак і штани.",
+    "examples": [
+      {
+        "en": "He wore a dark suit to the job interview.",
+        "uk": "На співбесіді він був у темному костюмі."
+      },
+      {
+        "en": "The space suit kept the astronaut safe in the harsh environment.",
+        "uk": "Скафандр захищав астронавта в суворих умовах."
+      }
+    ],
+    "synonyms": [
+      "agree",
+      "answer",
+      "match",
+      "fit"
+    ],
+    "added": "2026-12-01T17:52:40",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "adopted": {
+    "word": "adopted",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/əˈdɒptɪd/",
+    "part_of_speech": "дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "усиновлений"
+    ],
+    "uk_candidates": [
+      "усиновлений",
+      "запозичений",
+      "засвоєний",
+      "названий",
+      "прийомний"
+    ],
+    "definition_en": "To choose to take someone or something as your own.",
+    "simple_en": "To decide to take a child or an idea as your own.",
+    "explanation_uk": "Вирішити взяти дитину чи ідею як свою.",
+    "examples": [
+      {
+        "en": "The couple adopted a baby from a local orphanage.",
+        "uk": "Пара усиновила дитину з місцевого дитячого будинку."
+      },
+      {
+        "en": "The company adopted new policies to improve its environmental impact.",
+        "uk": "Компанія прийняла нову політику для покращення впливу на навколишнє середовище."
+      }
+    ],
+    "synonyms": [
+      "taken in",
+      "taken on",
+      "taken up"
+    ],
+    "added": "2026-12-01T17:56:41",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "staff": {
+    "word": "staff",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ˈstæf/",
+    "part_of_speech": "іменник, дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "персонал"
+    ],
+    "uk_candidates": [
+      "персонал",
+      "штабний",
+      "штатний",
+      "жезл",
+      "штат",
+      "палиця",
+      "стовп",
+      "флагшток",
+      "ціпок",
+      "штаб",
+      "укомплектовувати штати"
+    ],
+    "definition_en": "A group of people who work in an organization or a place.",
+    "simple_en": "A group of workers or employees.",
+    "explanation_uk": "Група робітників або службовців.",
+    "examples": [
+      {
+        "en": "The hospital has a large staff of doctors and nurses.",
+        "uk": "У лікарні працює великий штат лікарів і медсестер."
+      },
+      {
+        "en": "The company is hiring more staff to expand its operations.",
+        "uk": "Компанія наймає більше персоналу, щоб розширити свою діяльність."
+      }
+    ],
+    "synonyms": [
+      "personnel",
+      "employees",
+      "workers",
+      "team"
+    ],
+    "added": "2026-12-01T17:58:42",
+    "stats": {
+      "correct": 1,
+      "wrong": 0,
+      "last_tested": "2026-12-01T18:08:13"
+    }
+  },
+  "stuff": {
+    "word": "stuff",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/stʌf/",
+    "part_of_speech": "noun/verb",
+    "level": "B1",
+    "translation_uk": [
+      "речі"
+    ],
+    "uk_candidates": [
+      "речі",
+      "крам",
+      "предмет",
+      "майно",
+      "матеріал",
+      "матерія",
+      "мікстура",
+      "виповнити",
+      "наглотити",
+      "утискати",
+      "забивати",
+      "напихати",
+      "фарширувати",
+      "запихати",
+      "натасувати",
+      "заповнювати",
+      "начиняти",
+      "пломбувати"
+    ],
+    "definition_en": "Miscellaneous items or objects; unspecified things or matters.",
+    "simple_en": "Stuff means different things or items that are not specific.",
+    "explanation_uk": "Stuff означає різні речі або предмети, які не є конкретними.",
+    "examples": [
+      {
+        "en": "She packed a bag with all her stuff.",
+        "uk": "Вона спакувала сумку з усіма своїми речами."
+      },
+      {
+        "en": "The room was filled with old stuff.",
+        "uk": "Кімната була завалена старими речами."
+      }
+    ],
+    "synonyms": [
+      "doodad",
+      "thingamabob",
+      "gear"
+    ],
+    "added": "2026-12-01T18:00:19",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "achieve": {
+    "word": "achieve",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/əˈtʃiːv/",
+    "part_of_speech": "дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "досягти",
+      "успішно виконувати",
+      "добиватися"
+    ],
+    "uk_candidates": [
+      "досягти",
+      "успішно виконувати",
+      "добиватися",
+      "відбувати",
+      "досягати",
+      "достигати"
+    ],
+    "definition_en": "To succeed in doing something, especially in school or work.",
+    "simple_en": "To do something successfully, like getting good grades.",
+    "explanation_uk": "Робити щось успішно, наприклад отримувати хороші оцінки.",
+    "examples": [
+      {
+        "en": "She achieved her goal of getting into her dream university.",
+        "uk": "Вона досягла своєї мети – вступила до омріяного університету."
+      },
+      {
+        "en": "He achieved a perfect score on the math test.",
+        "uk": "Він отримав ідеальний бал на тесті з математики."
+      }
+    ],
+    "synonyms": [
+      "accomplish",
+      "complete",
+      "effect",
+      "execute"
+    ],
+    "added": "2026-12-01T18:02:13",
+    "stats": {
+      "correct": 0,
+      "wrong": 1,
+      "last_tested": "2026-12-01T18:08:13"
+    }
+  },
+  "hesitate": {
+    "word": "hesitate",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ˈhɛzɪteɪt/",
+    "part_of_speech": "дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "вагатися",
+      "не зважуватися",
+      "соромитися"
+    ],
+    "uk_candidates": [
+      "вагатися",
+      "не зважуватися",
+      "соромитися",
+      "важитися",
+      "коливатися",
+      "сумніватися",
+      "заїкатися",
+      "роздумувати"
+    ],
+    "definition_en": "To stop or pause when making a decision or taking an action; to be uncertain about something.",
+    "simple_en": "To think carefully before doing something.",
+    "explanation_uk": "Добре подумати, перш ніж щось робити.",
+    "examples": [
+      {
+        "en": "She hesitated before answering the question.",
+        "uk": "Вона вагалася, перш ніж відповісти на запитання."
+      },
+      {
+        "en": "He hesitated for a moment before opening the door.",
+        "uk": "Перш ніж відчинити двері, він трохи повагався."
+      }
+    ],
+    "synonyms": [
+      "falter",
+      "waver",
+      "stutter",
+      "vacillate"
+    ],
+    "added": "2026-12-01T18:02:30",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "abandon": {
+    "word": "abandon",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/əˈbæn.dən/",
+    "part_of_speech": "дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "відмовитися",
+      "відмовлятися від",
+      "віддаватися"
+    ],
+    "uk_candidates": [
+      "відмовитися",
+      "відмовлятися від",
+      "віддаватися",
+      "покидати",
+      "зацурати",
+      "невимушеність",
+      "розв'язність",
+      "нестриманість",
+      "залишати",
+      "зіставляти",
+      "кидати",
+      "лишати"
+    ],
+    "definition_en": "To stop using or doing something completely.",
+    "simple_en": "To stop doing or using something completely.",
+    "explanation_uk": "Повністю припинити робити або використовувати щось.",
+    "examples": [
+      {
+        "en": "She decided to abandon her plan to move to a new city.",
+        "uk": "Вона вирішила відмовитися від свого плану переїхати в нове місто."
+      },
+      {
+        "en": "The team abandoned their old strategy and tried something new.",
+        "uk": "Команда відмовилася від своєї старої стратегії та спробувала щось нове."
+      }
+    ],
+    "synonyms": [
+      "give up",
+      "quit",
+      "stop",
+      "cease"
+    ],
+    "added": "2026-12-01T18:03:35",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "negotiate": {
+    "word": "negotiate",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/nəˈɡəʊ.ʃi.eɪt/",
+    "part_of_speech": "дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "вести переговори",
+      "вести справу",
+      "домовлятися"
+    ],
+    "uk_candidates": [
+      "вести переговори",
+      "вести справу",
+      "домовлятися",
+      "обговорювати умови",
+      "пускати в обіг векселі",
+      "переборювати перешкоди",
+      "передавати векселі",
+      "переуступати векселі",
+      "продиратися крізь щось",
+      "укласти договір",
+      "укласти контракт",
+      "перебиратися",
+      "реалізувати",
+      "продавати"
+    ],
+    "definition_en": "To talk with someone to reach an agreement or settle a problem.",
+    "simple_en": "To discuss and agree on something with others.",
+    "explanation_uk": "Обговорювати та домовлятися про щось з іншими.",
+    "examples": [
+      {
+        "en": "They negotiated a new contract with the company.",
+        "uk": "З компанією домовилися про новий контракт."
+      },
+      {
+        "en": "The two countries are negotiating a peace agreement.",
+        "uk": "Дві країни ведуть переговори щодо мирної угоди."
+      }
+    ],
+    "synonyms": [
+      "discuss",
+      "talk",
+      "bargain",
+      "negotiate"
+    ],
+    "added": "2026-12-01T18:03:54",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "investigate": {
+    "word": "investigate",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "[ɪn.ˈves.tɪ.ɡeɪ̯t]",
+    "part_of_speech": "дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "розслідувати",
+      "дізнавати",
+      "досліджувати"
+    ],
+    "uk_candidates": [
+      "розслідувати",
+      "дізнавати",
+      "досліджувати",
+      "обсліджувати",
+      "обстежувати",
+      "випитати",
+      "доходити",
+      "стежити"
+    ],
+    "definition_en": "To look into something carefully to find out the truth.",
+    "simple_en": "To search for information or answers about something.",
+    "explanation_uk": "Шукати інформацію або відповіді про щось.",
+    "examples": [
+      {
+        "en": "The police are investigating the crime to find the culprit.",
+        "uk": "Поліція проводить розслідування злочину, щоб встановити винного."
+      },
+      {
+        "en": "She decided to investigate the strange noises coming from the basement.",
+        "uk": "Вона вирішила дослідити дивні звуки, що доносяться з підвалу."
+      }
+    ],
+    "synonyms": [
+      "underseek",
+      "examine",
+      "look into",
+      "probe"
+    ],
+    "added": "2026-12-01T18:05:42",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "anxious": {
+    "word": "anxious",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ˈaŋ(k)ʃəs/",
+    "part_of_speech": "прикметник",
+    "level": "B1",
+    "translation_uk": [
+      "тривожний",
+      "заклопотаний",
+      "прагнуючий"
+    ],
+    "uk_candidates": [
+      "тривожний",
+      "заклопотаний",
+      "прагнуючий",
+      "стурбований",
+      "занепокоєний",
+      "клопітний",
+      "неспокійний",
+      "стривожений"
+    ],
+    "definition_en": "Nervous and worried.",
+    "simple_en": "Feeling worried or nervous about something that might happen.",
+    "explanation_uk": "Почуття занепокоєння або нервозності з приводу того, що може статися.",
+    "examples": [
+      {
+        "en": "She was anxious about the exam results.",
+        "uk": "Її хвилювали результати іспиту."
+      },
+      {
+        "en": "He seemed anxious about the meeting with his boss.",
+        "uk": "Здавалося, він хвилювався зустріччю зі своїм босом."
+      }
+    ],
+    "synonyms": [
+      "worried",
+      "nervous",
+      "concerned",
+      "uneasy"
+    ],
+    "added": "2026-12-01T18:10:31",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "approach": {
+    "word": "approach",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/əˈpɹəʊt͡ʃ/",
+    "part_of_speech": "іменник, дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "підхід"
+    ],
+    "uk_candidates": [
+      "підхід",
+      "заходження",
+      "наближення",
+      "настання",
+      "під'їзд",
+      "подача",
+      "наступ",
+      "підступ",
+      "прихід",
+      "розбіг",
+      "зближатися",
+      "наставати",
+      "починати переговори",
+      "підступати",
+      "підходити",
+      "бути схожим",
+      "зближувати",
+      "підступатися",
+      "звертатися",
+      "межувати",
+      "наближатися"
+    ],
+    "definition_en": "To come near or to think about something in a particular way.",
+    "simple_en": "To move closer or to consider something in a specific way.",
+    "explanation_uk": "Підійти ближче або розглянути щось певним чином.",
+    "examples": [
+      {
+        "en": "The teacher approached the topic from a different angle.",
+        "uk": "Вчитель підійшов до теми з іншого боку."
+      },
+      {
+        "en": "They approached the problem with creativity.",
+        "uk": "До проблеми підійшли креативно."
+      }
+    ],
+    "synonyms": [
+      "come near",
+      "get close",
+      "think about",
+      "consider"
+    ],
+    "added": "2026-12-01T18:20:12",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "stubborn": {
+    "word": "stubborn",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ˈstʌbən/",
+    "part_of_speech": "прикметник",
+    "level": "B1",
+    "translation_uk": [
+      "упертий",
+      "впертий",
+      "затятий"
+    ],
+    "uk_candidates": [
+      "упертий",
+      "впертий",
+      "затятий",
+      "мерявий",
+      "неподатливий",
+      "завзятий",
+      "запеклий",
+      "настійливий",
+      "непоступливий",
+      "неуступчивий",
+      "доблесний",
+      "загрубілий",
+      "норовливий"
+    ],
+    "definition_en": "Refusing to change one's opinion or give in, especially when someone is trying to make you do something.",
+    "simple_en": "Not willing to change your mind or do what others want you to do.",
+    "explanation_uk": "Не бажає змінити свою думку або робити те, що хочуть інші.",
+    "examples": [
+      {
+        "en": "He is very stubborn and won't listen to anyone's advice.",
+        "uk": "Він дуже впертий і не слухає чиїхось порад."
+      },
+      {
+        "en": "She is stubborn about her choice of career, even though her parents disagree.",
+        "uk": "Вона вперта у виборі професії, хоча її батьки не згодні."
+      }
+    ],
+    "synonyms": [
+      "adamant",
+      "contrary",
+      "disobedient",
+      "headstrong"
+    ],
+    "added": "2026-12-01T18:21:15",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  },
+  "enable": {
+    "word": "enable",
+    "is_valid_word": true,
+    "suggestion": "",
+    "transcription": "/ɪˈneɪbəl/",
+    "part_of_speech": "дієслово",
+    "level": "B1",
+    "translation_uk": [
+      "включити",
+      "давати змогу",
+      "робити можливим"
+    ],
+    "uk_candidates": [
+      "включити",
+      "давати змогу",
+      "робити можливим",
+      "робити придатним"
+    ],
+    "definition_en": "To make someone able to do something or to give them the power to do something.",
+    "simple_en": "To help someone do something.",
+    "explanation_uk": "Допомогти комусь зробити щось.",
+    "examples": [
+      {
+        "en": "The new software enables users to easily manage their tasks.",
+        "uk": "Нове програмне забезпечення дозволяє користувачам легко керувати своїми завданнями."
+      },
+      {
+        "en": "The law enabled the company to start operating in the new market.",
+        "uk": "Закон дозволив компанії розпочати роботу на новому ринку."
+      }
+    ],
+    "synonyms": [
+      "activate",
+      "turn on",
+      "allow",
+      "authorize"
+    ],
+    "added": "2026-12-01T18:21:48",
+    "stats": {
+      "correct": 0,
+      "wrong": 0,
+      "last_tested": ""
+    }
+  }
+}
